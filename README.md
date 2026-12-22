@@ -21,6 +21,10 @@
 
 ---
 
+## Quick start
+
+Open [`index.html`](index.html) through a local static server to play Graviton in a desktop browser. The game uses plain HTML, CSS and JavaScript.
+
 ## Features
 
 ### 🎮 Core Gameplay
@@ -257,4 +261,3 @@ The game is optimized for smooth 60 FPS gameplay:
 - **Zero dependencies** — no build step, no framework overhead
 
 ---
-
