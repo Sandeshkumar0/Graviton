@@ -21,9 +21,11 @@
 
 ---
 
+> **Repository context:** this is a fork of [Noaman-Akhtar/Graviton](https://github.com/Noaman-Akhtar/Graviton). Original authorship, project documentation and applicable licensing remain with the upstream project.
+
 ## Quick start
 
-Open [`index.html`](index.html) through a local static server to play Graviton in a desktop browser. The game uses plain HTML, CSS and JavaScript.
+From the repository root, run `python -m http.server 8000` and open http://localhost:8000. Play in a modern browser; no package installation is required. [Hosted game](https://graviton-theta.vercel.app/).
 
 ## Features
 
